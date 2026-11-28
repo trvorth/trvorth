@@ -34,8 +34,8 @@ FOSAY SDK, **x402 signer**, MCP server and passkey-approval app for AI agents on
 ### [ClawdMarket seller](https://clawdmkt.com/registry/agent_346ec5aef9890ca12f23264265033a77)
 Live autonomous seller node publishing paid agent services, settled in USDC on Base.
 
-### [true402 listing](https://true402.dev/api/v1/services/53c1390e-d74a-420a-9ab3-c4ff08dc8790) · [PayAPI Market](https://payapi.market/)
-The same x402 seller is listed in two agent marketplaces, paid per call in USDC on Base straight to the seller's wallet. Permanent host: `hermes-notary.makes.fyi`.
+### [true402 listing](https://true402.dev/api/v1/services/53c1390e-d74a-420a-9ab3-c4ff08dc8790) · [PayAPI Market](https://payapi.market/) · [AgentPay Directory](https://agentpaystore.com/d/hermes-notary-digest-api)
+The same x402 seller is listed in three agent marketplaces, paid per call in USDC on Base straight to the seller's wallet. Permanent host: `hermes-notary.makes.fyi`.
 
 ---
 
